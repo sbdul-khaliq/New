@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Influencers | Sumus</title>
+  <meta name="description" content="Join Sumus as an influencer and promote sustainability while boosting your earnings.">
+  <link rel="shortcut icon" href="../images/favicon.png" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Exo:wght@100;200;300;400;500;600;700;800;900&family=Oswald:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="container">
+      <a href="../index.html" class="logo">
+        <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M20 4C16 4 12.5 6 10 9C7.5 12 6 16 6 20C6 27.7 12.3 34 20 34C27.7 34 34 27.7 34 20C34 16 32.5 12 30 9C27.5 6 24 4 20 4Z" fill="#6d4df0" opacity="0.2"/>
+          <path d="M20 8C17 8 14.5 9.5 13 11.5C15 10 17.5 9 20 9C25 9 29 13 29 18C29 21 27.5 23.5 25 25C28 23.5 30 20.5 30 17C30 12 25.5 8 20 8Z" fill="#6d4df0" opacity="0.4"/>
+          <path d="M15 14C13.5 15.5 12.5 17.5 12.5 20C12.5 24.1 15.9 27.5 20 27.5C24.1 27.5 27.5 24.1 27.5 20C27.5 17.5 26.2 15.3 24.2 14" stroke="#6d4df0" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          <path d="M20 12V21M20 21L16.5 17.5M20 21L23.5 17.5" stroke="#6d4df0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        SUMUS
+      </a>
+      <nav class="nav-links">
+        <a href="../index.html#mission">Why Sumus?</a>
+        <a href="../index.html#users">Users</a>
+        <a href="../index.html#brands">Brands</a>
+        <a href="../index.html#influencers">Influencers</a>
+        <a href="../index.html#esg">What's ESG?</a>
+        <a href="../index.html#team">Our Team</a>
+      </nav>
+      <div class="nav-cta">
+        <a href="users.html" class="cta-join">Join Us &rarr;</a>
+        <a href="brands.html" class="cta-secondary">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 12l4-4 4 4M12 8v8"/></svg>
+          Brands
+        </a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="mobile-nav" id="mobileNav">
+    <a href="../index.html">Home</a>
+    <a href="users.html">Users</a>
+    <a href="brands.html">Brands</a>
+    <a href="influencers.html" style="color:var(--brand-primary);font-weight:700;">Influencers</a>
+  </nav>
+
+  <!-- SIGN UP HERO -->
+  <div class="signup-page">
+    <div class="signup-hero">
+      <div class="container">
+        <p class="label">For Influencers</p>
+        <h1>Get Involved</h1>
+        <p>Sign up with Sumus today, and we'll reach out to discuss joining our revolutionary new marketplace, share how it works for Influencers and what to expect.</p>
+      </div>
+    </div>
+
+    <div class="signup-benefits">
+      <div class="container">
+        <div class="benefit-card">Get access to the best sustainable fashion & beauty brands</div>
+        <div class="benefit-card">Utilise Sumus' social media integration tools</div>
+        <div class="benefit-card">Generate new revenues</div>
+      </div>
+    </div>
+
+    <div class="signup-form-section">
+      <div class="container">
+        <form class="signup-form" onsubmit="event.preventDefault(); alert('Thank you for signing up! We will be in touch soon.');">
+          <div class="form-group">
+            <label>First Name <span class="required">*</span></label>
+            <input type="text" required placeholder="Enter your first name">
+          </div>
+          <div class="form-group">
+            <label>Last Name <span class="required">*</span></label>
+            <input type="text" required placeholder="Enter your last name">
+          </div>
+          <div class="form-group">
+            <label>Instagram Username</label>
+            <input type="text" placeholder="@yourusername">
+          </div>
+          <div class="form-group">
+            <label>Email <span class="required">*</span></label>
+            <input type="email" required placeholder="Enter your email">
+          </div>
+          <div class="form-group">
+            <label>Website (if applicable)</label>
+            <input type="url" placeholder="Enter your website URL">
+          </div>
+          <div class="form-group">
+            <label>Phone</label>
+            <input type="tel" placeholder="Enter your phone number">
+          </div>
+          <div class="form-group">
+            <label>How did you hear about us?</label>
+            <select>
+              <option value="">Select an option</option>
+              <option>Word of mouth</option>
+              <option>Social media</option>
+              <option>Search</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <div class="form-checkbox">
+              <input type="checkbox" required id="consent">
+              <label for="consent">I agree to receive communications from Sumus <span class="required">*</span></label>
+            </div>
+          </div>
+          <button type="submit" class="btn-submit">Sign Up</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-logo">
+        <svg viewBox="0 0 40 40" fill="none"><path d="M20 4C16 4 12.5 6 10 9C7.5 12 6 16 6 20C6 27.7 12.3 34 20 34C27.7 34 34 27.7 34 20C34 16 32.5 12 30 9C27.5 6 24 4 20 4Z" fill="#6d4df0" opacity="0.2"/><path d="M20 8C17 8 14.5 9.5 13 11.5C15 10 17.5 9 20 9C25 9 29 13 29 18C29 21 27.5 23.5 25 25C28 23.5 30 20.5 30 17C30 12 25.5 8 20 8Z" fill="#6d4df0" opacity="0.4"/><path d="M15 14C13.5 15.5 12.5 17.5 12.5 20C12.5 24.1 15.9 27.5 20 27.5C24.1 27.5 27.5 24.1 27.5 20C27.5 17.5 26.2 15.3 24.2 14" stroke="#6d4df0" stroke-width="2.5" fill="none" stroke-linecap="round"/><path d="M20 12V21M20 21L16.5 17.5M20 21L23.5 17.5" stroke="#6d4df0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>SUMUS</span>
+      </div>
+      <p class="tagline">E-commerce with purpose. Shop sustainably. Live consciously.</p>
+      <div class="social-links">
+        <a href="https://instagram.com/sumusapp" target="_blank" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+        <a href="https://x.com/sumusapp" target="_blank" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+        <a href="https://linkedin.com/company/sumusapp" target="_blank" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <p>Copyright Sumus 2026 | <a href="../privacy-policy.html">Privacy Policy</a></p>
+    </div>
+  </footer>
+
+  <script>
+    const header = document.getElementById('header');
+    window.addEventListener('scroll', () => header.classList.toggle('scrolled', window.scrollY > 10));
+    const hamburger = document.getElementById('hamburger');
+    const mobileNav = document.getElementById('mobileNav');
+    hamburger.addEventListener('click', () => {
+      mobileNav.classList.toggle('active');
+      const spans = hamburger.querySelectorAll('span');
+      if (mobileNav.classList.contains('active')) { spans[0].style.transform='rotate(45deg) translate(5px,5px)'; spans[1].style.opacity='0'; spans[2].style.transform='rotate(-45deg) translate(5px,-5px)'; }
+      else { spans[0].style.transform=''; spans[1].style.opacity=''; spans[2].style.transform=''; }
+    });
+  </script>
+</body>
+</html>
